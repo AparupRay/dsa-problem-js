@@ -7,6 +7,8 @@ const maxProfit = (prices) => {
       minPrice = prices[i];
       console.log("minPrice: ", minPrice);
     }
+    console.log("minPrice: ", minPrice);
+    console.log("prices[i]: ", prices[i]);
     let profit = prices[i] - minPrice;
     console.log("Profit: ", profit);
     if (profit > maxProfit) {
